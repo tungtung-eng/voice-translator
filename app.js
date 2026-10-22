@@ -8,6 +8,8 @@ const LANGS = {
   vi: { name: '越南文', native: 'Tiếng Việt', flag: '🇻🇳', speech: 'vi-VN', ocr: 'vie', tap: 'Nhấn để nói' },
   th: { name: '泰文', native: 'ภาษาไทย', flag: '🇹🇭', speech: 'th-TH', ocr: 'tha', tap: 'แตะเพื่อพูด' },
   id: { name: '印尼文', native: 'Bahasa Indonesia', flag: '🇮🇩', speech: 'id-ID', ocr: 'ind', tap: 'Ketuk untuk bicara' },
+  // Portugal Portuguese, not Brazilian: the key is also the translation code (Google/MyMemory accept pt-PT).
+  'pt-PT': { name: '葡萄牙文', native: 'Português', flag: '🇵🇹', speech: 'pt-PT', ocr: 'por', tap: 'Toque para falar' },
 };
 const ZH = 'zh-TW';
 const APP_VERSION = '2026.10.07';

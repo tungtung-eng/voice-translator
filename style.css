@@ -148,6 +148,6 @@ dialog h2 { margin-top: 0; }
 .about { font-size: .7em; color: var(--muted); line-height: 1.5; }
 
 @media (min-width: 700px) {
-  .lang-grid { grid-template-columns: repeat(6, 1fr); }
+  .lang-grid { grid-template-columns: repeat(7, 1fr); }
   body { max-width: 900px; margin: 0 auto; }
 }
